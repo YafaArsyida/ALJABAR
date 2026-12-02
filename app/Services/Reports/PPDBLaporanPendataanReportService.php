@@ -59,6 +59,7 @@ class PPDBLaporanPendataanReportService
                 return [
                     'nomor' => $index + 1,
                     'nama' => $item->ppdb_calon_siswa?->nama_siswa ?? '-',
+                    'nama_panggilan' => $item->ppdb_calon_siswa?->nama_panggilan ?? '-',
                     'nomorPendataan' => $item->nomor_pendaftaran ?? '-',
                     'jalur' => $item->ppdb_jalur?->nama_jalur ?? '-',
                     'tanggalPendataan' => $tanggalPendataan
