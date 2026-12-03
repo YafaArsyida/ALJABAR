@@ -12,3 +12,4 @@ class AkuntansiJurnalDetail extends Controller
         return view('keuangan.akuntansi.jurnal-detail');
     }
 }
+    
