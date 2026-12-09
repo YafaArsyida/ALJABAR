@@ -158,7 +158,11 @@
                 <span class="filter-label">JALUR SELEKSI</span><br>
                 <strong>{{ $jalur }}</strong>
             </td>
-            <td class="filter-cell" width="50%">
+            <td class="filter-cell" width="25%">
+                <span class="filter-label">BERSEDIA ORANG TUA ASUH</span><br>
+                <strong>{{ $bersediaOrangTuaAsuh }}</strong>
+            </td>
+            <td class="filter-cell" width="25%">
                 <span class="filter-label">PENCARIAN</span><br>
                 <strong>{{ $pencarian }}</strong>
             </td>

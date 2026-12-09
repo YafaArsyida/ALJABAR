@@ -106,6 +106,7 @@ class PPDBAdminController extends Controller
             'jenjang' => ['required', 'integer'],
             'periode' => ['required', 'integer'],
             'jalur' => ['nullable', 'integer'],
+            'bersedia_orang_tua_asuh' => ['nullable', 'in:ya,tidak'],
             'search' => ['nullable', 'string', 'max:150'],
         ]);
 
